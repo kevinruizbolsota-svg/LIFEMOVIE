@@ -2,6 +2,8 @@
 
 Life Movie is a Windows desktop app built with Godot. This repository contains the app source under `LifeMovie/`; the portable Windows download is available from [GitHub Releases](https://github.com/kevinruizbolsota-svg/LIFEMOVIE/releases/latest).
 
+Open the [PINSEL ART web editor](https://kevinruizbolsota-svg.github.io/LIFEMOVIE/).
+
 ## Download and run
 
 1. Download and extract `LifeMovie-Windows-Portable.zip` from the latest release.
